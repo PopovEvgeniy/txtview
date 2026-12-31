@@ -17,7 +17,7 @@ int main(int argc,char *argv[])
  switch (argc)
  {
   case 1:
-  show_message("You must give a target file name as the command-line argument");
+  show_error("You must give a target file name as the command-line argument");
   exit(COMMAND_LINE_ARGUMENTS_ERROR);
   break;
   case 2:
@@ -34,8 +34,8 @@ int main(int argc,char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("Txt view 1.0.1");
- puts("The simple tool for printing text files to the console by Popov Evgeniy Alekseyevich,2019-2026 years");
+ puts("Txt view 1.0.2");
+ puts("The simple tool for printing text files to the console by Popov Evgeniy Alekseyevich,2019-2027 years");
  puts("This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
  putchar('\n');
 }
